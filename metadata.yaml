@@ -1,0 +1,6 @@
+name: "astrbot_plugin_bzcx"
+author: "giri"
+description: "本子图片搜索插件,通过图片查找漫画出处。整合4个专业搜索引擎(SauceNAO, ascii2d, EHentai, IQDB),获取soutubot.moe同款搜索结果"
+version: "1.0.1"
+repo: ""
+

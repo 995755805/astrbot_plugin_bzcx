@@ -1,0 +1,63 @@
+{
+    "saucenao_api_key": {
+        "type": "string",
+        "description": "SauceNAO API密钥",
+        "hint": "在 https://saucenao.com/user.php 注册账号后获取API Key。留空则使用免费配额(每30秒6次)",
+        "default": ""
+    },
+    "ehentai_cookies": {
+        "type": "string",
+        "description": "EHentai Cookies",
+        "hint": "格式: ipb_member_id=xxx; ipb_pass_hash=xxx。用于访问EHentai,提高搜索结果",
+        "default": ""
+    },
+    "proxy": {
+        "type": "string",
+        "description": "代理服务器",
+        "hint": "格式: http://127.0.0.1:7890 或 socks5://127.0.0.1:1080。留空则不使用代理",
+        "default": ""
+    },
+    "max_results": {
+        "type": "int",
+        "description": "最大结果数量",
+        "hint": "每个搜索引擎返回的最大结果数量,范围1-5",
+        "default": 3
+    },
+    "timeout": {
+        "type": "int",
+        "description": "请求超时时间(秒)",
+        "hint": "搜索请求的超时时间,建议30-60秒",
+        "default": 45
+    },
+    "enable_ascii2d": {
+        "type": "bool",
+        "description": "启用ascii2d搜索",
+        "hint": "ascii2d是日本的以图搜图服务,适合二次元图片",
+        "default": true
+    },
+    "enable_saucenao": {
+        "type": "bool",
+        "description": "启用SauceNAO搜索",
+        "hint": "SauceNAO是最常用的二次元图片搜索引擎",
+        "default": true
+    },
+    "enable_ehentai": {
+        "type": "bool",
+        "description": "启用EHentai搜索",
+        "hint": "EHentai专门搜索本子内容,需要配置Cookies才能获取更好结果",
+        "default": true
+    },
+    "enable_iqdb": {
+        "type": "bool",
+        "description": "启用IQDB搜索",
+        "hint": "IQDB是专业的二次元图片数据库,与soutubot.moe使用相同的核心引擎",
+        "default": true
+    },
+    "min_similarity": {
+        "type": "int",
+        "description": "最低相似度(%)",
+        "hint": "只显示相似度高于此值的结果,范围1-100",
+        "default": 60
+    }
+}
+
